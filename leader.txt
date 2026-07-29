@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 pogi si nicolo
+=======
+Pogi ko duz
+>>>>>>> e8da92831a20df61c952771d156d9b8b8b3be1fe
